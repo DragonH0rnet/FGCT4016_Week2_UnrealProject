@@ -157,14 +157,14 @@ DEFINE_VTABLE_PTR_HELPER_CTOR(USideScrollingInteractable);
 // ********** End Interface USideScrollingInteractable *********************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_Statics
+struct Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_USideScrollingInteractable, USideScrollingInteractable::StaticClass, TEXT("USideScrollingInteractable"), &Z_Registration_Info_UClass_USideScrollingInteractable, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(USideScrollingInteractable), 2580787940U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_3846986060(TEXT("/Script/MyProject"),
-	Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_3846986060(TEXT("/Script/MyProject"),
+	Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_MyProject_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // ********** End Registration *********************************************************************

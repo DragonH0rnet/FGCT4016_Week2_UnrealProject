@@ -17,13 +17,13 @@ public:
 
 protected:
 	//Called when the actor is constructed
-	virtual void OnConstruction();
+	virtual void OnConstruction(const FTransform& Transform) override;
 
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
 
 	// Called when actor destroyed
-	virtual void EndPlay();
+	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
 
 public:	
 	// Called every frame

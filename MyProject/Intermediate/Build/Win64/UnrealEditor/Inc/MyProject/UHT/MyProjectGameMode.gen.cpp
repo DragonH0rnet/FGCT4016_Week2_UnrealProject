@@ -106,14 +106,14 @@ AMyProjectGameMode::~AMyProjectGameMode() {}
 // ********** End Class AMyProjectGameMode *********************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_Statics
+struct Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_AMyProjectGameMode, AMyProjectGameMode::StaticClass, TEXT("AMyProjectGameMode"), &Z_Registration_Info_UClass_AMyProjectGameMode, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(AMyProjectGameMode), 3360464350U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_2233362508(TEXT("/Script/MyProject"),
-	Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2403782_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_2233362508(TEXT("/Script/MyProject"),
+	Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_Ben_Documents_GitHub_FGCT4016_Week2_UnrealProject_MyProject_Source_MyProject_MyProjectGameMode_h__Script_MyProject_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // ********** End Registration *********************************************************************

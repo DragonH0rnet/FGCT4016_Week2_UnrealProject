@@ -12,8 +12,9 @@ AMyActor::AMyActor()
 }
 
 //Called when the actor is constructed
-void AMyActor::OnConstruction()
+void AMyActor::OnConstruction(const FTransform& Transform)
 {
+	Super::OnConstruction(Transform);
 	UE_LOG(LogTemp, Display, TEXT("Actor Constructed"));
 }
 
@@ -23,6 +24,7 @@ void AMyActor::BeginPlay()
 {
 	Super::BeginPlay();
 	UE_LOG(LogTemp, Display, TEXT("Actor Began Play"));
+	GEngine->AddOnScreenDebugMessage(-1, 5.f, FColor::Green, TEXT("Actor Began Play"));
 	FActorSpawnParameters Params;
 }
 
@@ -31,16 +33,14 @@ void AMyActor::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 	UE_LOG(LogTemp, Display, TEXT("Actor Ticked"));
-	Destroy();
 }
 
 //Called when the actor is destroyed
-void AMyActor::EndPlay() 
+void AMyActor::EndPlay(const EEndPlayReason::Type EndPlayReason) 
 {
 	UE_LOG(LogTemp, Display, TEXT("Actor Destroyed"));
 	FActorSpawnParameters Params;
-	Params.Owner = this;
-	GetWorld()->SpawnActor<AMyActor>(AMyActor::StaticClass(), Params);
+	Super::EndPlay(EndPlayReason);
 
 }
 
